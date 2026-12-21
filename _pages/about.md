@@ -12,8 +12,6 @@ redirect_from:
 - **[Dec 16, 2026]** Our paper, *[When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets](https://openreview.net/forum?id=lXiUD5V7wG)*, has been accepted at **ICLR 2027**!
 <hr style="margin-bottom: 40px;">
 
----
-
 I am a researcher with a strong foundation in **computer systems**, now focusing on **large language models (LLMs), multimodal learning, model merging, agentic AI, and trustworthy AI**, with particular interests in **reinforcement learning, preference optimization, and capability transfer**.
 
 I hold a Master’s degree in Data Science from the University of Pennsylvania (GPA 4.0/4.0), where I completed coursework in machine learning, computer systems, algorithms, GPU computing, and artificial intelligence.
