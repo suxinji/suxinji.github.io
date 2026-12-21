@@ -10,6 +10,7 @@ redirect_from:
 ## News
 
 - **[Dec 16, 2026]** Our paper, *[When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets](https://openreview.net/forum?id=lXiUD5V7wG)*, has been accepted at **ICLR 2027**!
+<hr style="margin-bottom: 40px;">
 
 ---
 
